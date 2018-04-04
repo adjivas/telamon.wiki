@@ -26,3 +26,6 @@ L'unités lexicales commentaires n'est pas encore prete, voir [354](https://gith
 Appuyé par ce papier :
 http://spw17.langsec.org/papers/chifflier-parsing-in-2017.pdf -- Writing parsers like it is 2017 -- Démonstration de Nom/Rust.
 
+## Autre
+- http://smallcultfollowing.com/babysteps/blog/2015/09/14/lalrpop/
+- https://github.com/rodrigorc/lemon_rust
