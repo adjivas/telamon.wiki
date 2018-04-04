@@ -3,13 +3,13 @@ Parseur comprenant :
 - numero de ligne et colone.
 - commentaire.
 
-| N | Solution      | Rust's version | Type                            |
-| - | ------------- | -------------- | ------------------------------- |
-| 1 | Flex/C, link  | stable         | lexical analysis                |
-| 2 | nom           | stable         | parser combinators              |
-| 3 | Lalrpop       | stable         | parser generator/LR             |
-| 4 | pest          | stable         | parsing expression grammar/PEG  |
-| 5 | RustLex       | nightly        | Lexical analysers generator     |
+| N | Solution      | Rust's version | Type     | Description                     |
+| - | ------------- | -------------- | -------- | ------------------------------- |
+| 1 | Flex/C, link  | stable         | .l       | lexical analysis                |
+| 2 | nom           | stable         |          | parser combinators              |
+| 3 | Lalrpop       | stable         | .lalrpop | parser generator/LR             |
+| 4 | pest          | stable         |          | parsing expression grammar/PEG  |
+| 5 | RustLex       | nightly        | .l/rs    | Lexical analysers generator     |
 
 * kevinmehall@rust-peg/PEG -- pas de support des commentaires, voir issue [178](https://github.com/kevinmehall/rust-peg/issues/178) 
 * ragel -- exclue de la liste pour cette raison : http://www.colm.net/news/2016/07/31/ragel-target-langs.html
