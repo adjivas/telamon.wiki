@@ -20,7 +20,8 @@ doy/vt100-rust tout comme telamon-gen utilise Flex, la différence ici c'est que
 Voir l'[implementation Rust](https://github.com/doy/vt100-rust) et le [submodule](https://github.com/doy/libvt100/tree/b7d5ababc641e86e70308f182ad768b5fc1e99a1).
 
 ### Lalrpop
-L'unités lexicales commentaires n'est pas encore prete, voir [354](https://github.com/lalrpop/lalrpop/issues/354) .
+
+"if you have comments you can still use LALRPOP, you will just need to write a custom lexer."
 
 ### Nom
 Appuyé par ce papier :
