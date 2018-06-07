@@ -10,8 +10,8 @@ Set:
   - [ ] **missing_parametric_set**: This parametric set should be defined
 
 Define-Enum:
-- [x] **name_multi** (ok): A set enum is unique
-- [x] **field_name_multi** (ok): A field from a enum is unique.
+- [x] **name_multi**: A set enum is unique
+- [x] **field_name_multi**: A field from a enum is unique.
 - A basic enum is configurable by a list of {N} [parametric set](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/parametric_set.exh)
   - [ ] **missing_parametric_set**: This parametric set should be defined
 - A enum [alias](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/single_enum.exh#L9): 
