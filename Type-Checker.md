@@ -13,7 +13,7 @@ Define-Enum:
 - [x] **name_redefinition**: A set enum is unique
 - [x] **field_name_redefinition**: A field from a enum is unique.
 - A basic enum is configurable by a list of {N} [parametric set](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/parametric_set.exh)
-  - [ ] **missing_parametric_set**: This parametric set should be defined
+  - [x] **missing_parametric_set**: This parametric set should be defined
 - A enum [alias](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/single_enum.exh#L9): 
   - [x] **missing_alias_value**: A alias should refers a defined fields from same enum.
 - A enum [antisymmetric]:
