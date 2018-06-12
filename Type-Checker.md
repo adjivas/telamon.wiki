@@ -7,7 +7,7 @@ Set:
   - (verifier que les variables $ soit bien definit par SetDefKey (voir ir/set.rs) et par l'argument parametrique d'une Set)
   - (verifier qu'un argument parametrique de subsetof value soit bien definit par son parent et qu'il soit bien du meme type)
 - A set is configurable by only [parametric set](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/parametric_set.exh)
-  - [ ] **missing_parametric_set**: This parametric set should be defined
+  - [x] **missing_parametric_set**: This parametric set should be defined
 
 Define-Enum:
 - [x] **name_redefinition**: A set enum is unique
