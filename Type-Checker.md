@@ -1,5 +1,5 @@
 Set:
-- [ ] **multiple_name_set**: A set name is unique
+- [x] **redefinition_name_set**: A set name is unique
 - [ ] **missing_key_set**: A set should always have the keys: *type*, *id_type*, *id_getter*, *iterator*, *getter* (see paragraph 3.3.1 Program Representation Declaration)
   - (clef optionnel -> subsetof implique necessairement une clef from_superset).
   - (verifier que le super ensemble existe - subsetof)
@@ -10,8 +10,8 @@ Set:
   - [ ] **missing_parametric_set**: This parametric set should be defined
 
 Define-Enum:
-- [x] **name_multi**: A set enum is unique
-- [x] **field_name_multi**: A field from a enum is unique.
+- [x] **name_redefinition**: A set enum is unique
+- [x] **field_name_redefinition**: A field from a enum is unique.
 - A basic enum is configurable by a list of {N} [parametric set](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/parametric_set.exh)
   - [ ] **missing_parametric_set**: This parametric set should be defined
 - A enum [alias](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/single_enum.exh#L9): 
