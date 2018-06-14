@@ -1,5 +1,6 @@
 Set:
 - [x] **redefinition_name_set**: A set name is unique
+- [ ] **field_name_redefinition**: A field from a set is unique.
 - [x] **undefined_key_set**: A set should always have the keys: *type*, *id_type*, *id_getter*, *iterator*, *getter* (see paragraph 3.3.1 Program Representation Declaration)
   - [x] **undefined_superset_key** (clef optionnel -> subsetof implique necessairement une clef from_superset).
   - [x] **undefined_parametric_superset** (verifier que le super ensemble existe - subsetof)
