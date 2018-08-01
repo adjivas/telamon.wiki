@@ -18,7 +18,7 @@
 - A enum [alias](https://github.com/ulysseB/telamon/blob/master/telamon-gen/cc_tests/src/single_enum.exh#L9): 
   - [x] **undefined_alias_value**: A alias should refers a defined fields from same enum.
 - A enum [antisymmetric]:
-  - [ ] **undefined_field_antisymmetric**: A antisymmetric should refers a defined fields from same enum.
+  - [x] **undefined_field_antisymmetric**: A antisymmetric should refers a defined fields from same enum.
 - A enum [symmetric]:
   - [x] **symmetric_untwo_parametric**: A antisymmetric should refers from two parametric.
   - [x] **symmetric_unsame_parametric**: A antisymmetric should refers from same parametric.
